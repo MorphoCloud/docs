@@ -29,7 +29,7 @@ MorphoCloud does not provide the security controls necessary for Human Subject R
 
 - **Strict Prohibition:** Usage of MorphoCloud for any "Human Subject Research," as defined in 45 CFR 46, or for data protected by privacy laws such as HIPAA, is strictly prohibited.
 - **De-identified Data Is Allowed:** You may use data that is fully de-identified, meaning no one can readily tell whose it is. This includes anonymized medical and dental scans, public de-identified datasets, and skeletal or museum specimens.
-- **Remove Identifiers Before Upload:** Before you upload medical images, remove names and other identifiers from the file headers.
+- **Remove Identifiers Before Upload:** Before you upload medical images, remove names and other identifiers from the file headers and from the images themselves.
 - **User Responsibility:** It is the user's sole responsibility to ensure their data is fully de-identified and does not meet the legal threshold for HSR before uploading it to the Service.
 
 ---
